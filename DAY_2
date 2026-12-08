@@ -1,3 +1,4 @@
+//by using escape sequence
 class Main{
     public static void main(String[]args){
         System.out.println("NGP\"CS\"BATCH");
