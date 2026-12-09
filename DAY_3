@@ -18,3 +18,33 @@ public class Main{
     }
 }
 }
+// 2
+import java.util.*;
+public class Main{
+    
+
+
+    public static void main(String[]args){
+    Scanner sc = new Scanner(System.in);
+    int h = sc.nextInt();
+    switch(h)
+    {
+        case 1:
+            System.out.print("CSE");
+            break;
+        case 2:
+            System.out.print("EEE");
+            break;
+        case 3:
+            System.out.print("CSBS");
+            break;
+        case 4:
+            System.out.print("CS");
+            break;
+        case 5:
+            System.out.print("AIML");
+        default:
+            System.out.print("invalid");
+    }
+}
+}
