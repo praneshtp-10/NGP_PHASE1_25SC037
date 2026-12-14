@@ -1,1 +1,12 @@
+import java.util.*;
+   class Main{
+        public static void main(String[]args){
+           Scanner sc = new Scanner(System.in);
+           String s= sc.nextLine();
+           String b=sc.nextLine(); 
 
+           StringBuilder sc1 = new StringBuilder(s);
+           sc1.append(b);
+           System.out.print(sc1);
+        }
+   }
