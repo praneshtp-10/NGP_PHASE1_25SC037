@@ -10,3 +10,18 @@ import java.util.*;
            System.out.print(sc1);
         }
    }
+
+import java.util.*;
+   class Main{
+        public static void main(String[]args){
+           Scanner sc = new Scanner(System.in);
+           String s= sc.nextLine();
+           int b=sc.nextInt(); 
+           int e=sc.nextInt();
+
+           StringBuilder sc1 = new StringBuilder(s);
+           sc1.delete(b,e);
+           System.out.print(sc1);
+        }
+   }
+        
