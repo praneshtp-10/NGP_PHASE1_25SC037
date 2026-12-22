@@ -95,3 +95,43 @@ class Main{
         System.out.print(ts);
     }
 }
+
+import java.util.*;
+public class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter array Size:");
+        int n = sc.nextInt();
+        
+       ArrayList a= new ArrayList();
+       for(int i = 0;i<n;i++){
+           a.add(sc.nextInt());
+       }
+       TreeSet ts = new TreeSet();
+       ts.addAll(a);
+       System.out.println(ts);
+       ts.remove(10);
+       System.out.println("After Removing 10 :"+ts);
+       System.out.println("element 20 is present in the set:"+ts.contains(20));
+       System.out.println("Size :"+ts.size());
+       TreeSet<Integer> ts2 = new TreeSet<>();
+        ts2.add(30);
+        ts2.add(10);
+        ts2.add(20);
+        ts2.add(40);
+        System.out.println("TreeSet: " + ts2);
+        System.out.println("First: " + ts2.first());
+        System.out.println("Last: " + ts2.last());
+        System.out.println("Higher: " + ts2.higher(20));
+        System.out.println("Lower: " + ts2.lower(20));
+        System.out.println("Ceiling: " + ts2.ceiling(25));
+        System.out.println("Floor: " + ts2.floor(25));
+        System.out.println("Size: " + ts2.size());
+        System.out.println("Contains: " + ts2.contains(20));
+        System.out.println("Descending: " + ts2.descendingSet());
+        System.out.println("SubSet: " + ts2.subSet(10, 30));
+        System.out.println("Poll First: " + ts2.pollFirst());
+        System.out.println("Poll Last: " + ts2.pollLast());
+        System.out.println("Final TreeSet: " + ts2);
+    }
+}
