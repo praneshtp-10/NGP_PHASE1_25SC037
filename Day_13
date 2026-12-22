@@ -77,3 +77,21 @@ public class Main
          }
 	}
 }
+
+TreeSet
+
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter array list:");
+        int n = sc.nextInt();
+        ArrayList a= new ArrayList();
+        for(int i=0;i<n;i++){
+            a.add(sc.nextInt());
+        }
+        TreeSet ts =new TreeSet();
+        ts.addAll(a);
+        System.out.print(ts);
+    }
+}
