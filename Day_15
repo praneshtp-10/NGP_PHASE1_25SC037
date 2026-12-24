@@ -22,3 +22,26 @@ class Main {
         sc.close();
     }
 }
+
+2. LARGEST ELEMENT IN ARRAY USING RECURSION:
+
+import java.util.*;
+class Main{
+    static int max(int arr[],int n){
+        if(n==0){
+            return arr[0];
+        }
+        int res=max(arr,n-1);
+        if(arr[n-1]>res)
+        return arr[n-1];
+        return res;  
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner (System.in);
+        int n =sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+            arr[i]=sc.nextInt();
+            System.out.print(max(arr,n));
+    }
+}
