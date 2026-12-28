@@ -101,3 +101,123 @@ public class Main{
 	    
 	}
 }
+
+. COUNT THE NUMBER OF ODD AND EVEN NUMBERS USING LINKED LIST:
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+public class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void SumofNodes(){
+        if(head==null){
+            System.out.println("LinkedList is Empty!");
+            return;
+        }
+        else{
+            int se=0;
+            int so=0;
+            Node tail=head;
+            while(tail!=null){
+                if(tail.data%2==0){
+                    se++;
+                    tail=tail.next;
+                }else{
+                     so++;
+                     tail=tail.next;
+                }
+               
+            }
+            System.out.println("Sum of Even Nodes is : "+se);
+            System.out.println("Sum of Odd Nodes is : "+so);
+        }
+        
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int d = sc.nextInt();
+	    Main m = new Main();
+	    while(d!=-1){
+	        m.insert(d);
+	        d=sc.nextInt();
+	    }
+	    m.SumofNodes();
+	    
+	}
+}
+
+4. FINDING MINIMUM VALUE :
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+public class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void mon(){
+        int max=Integer.MIN_VALUE;
+        if(head==null){
+            System.out.println("LinkedList is Empty!");
+            return;
+        }
+        else{
+            tail=head;
+            
+            while(tail!=null){
+                
+                if((tail.data)>max){
+                    
+                    max=tail.data;
+                    tail=tail.next;
+                }
+               
+            }
+            System.out.println("Maximum  Nodes is : "+max);
+        }
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int d = sc.nextInt();
+	    Main m = new Main();
+	    while(d!=-1){
+	        m.insert(d);
+	        d=sc.nextInt();
+	    }
+	    m.mon();
+	    
+	}
+}
+
